@@ -1,0 +1,143 @@
+/* Awards Section Styles */
+.awards-section {
+    padding: 4rem 0;
+    background: var(--primary-navy);
+    overflow: hidden;
+    position: relative;
+}
+
+.awards-header {
+    margin-bottom: 2.5rem;
+}
+
+.awards-label {
+    display: inline-block;
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.awards-header h3 {
+    color: var(--text-light);
+    font-size: 1.75rem;
+    font-family: var(--font-serif);
+    margin: 0;
+}
+
+.awards-marquee {
+    width: 100%;
+    overflow: hidden;
+    mask-image: linear-gradient(to right,
+            transparent,
+            black 10%,
+            black 90%,
+            transparent);
+    -webkit-mask-image: linear-gradient(to right,
+            transparent,
+            black 10%,
+            black 90%,
+            transparent);
+}
+
+.marquee-track {
+    display: flex;
+    gap: 3rem;
+    animation: marquee 30s linear infinite;
+    width: max-content;
+}
+
+.marquee-track:hover {
+    animation-play-state: paused;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.award-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.award-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--accent-gold);
+    transform: translateY(-2px);
+}
+
+.award-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--gradient-gold);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.award-icon svg {
+    width: 28px;
+    height: 28px;
+    color: var(--primary-navy);
+}
+
+.award-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.award-name {
+    color: var(--text-light);
+    font-weight: 600;
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+.award-org {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .awards-section {
+        padding: 3rem 0;
+    }
+
+    .marquee-track {
+        gap: 2rem;
+    }
+
+    .award-item {
+        padding: 0.75rem 1rem;
+    }
+
+    .award-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .award-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+}
