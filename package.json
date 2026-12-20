@@ -6,8 +6,14 @@
   "engines": {
     "node": ">=20"
   },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "nodemailer": "^8.0.1"
+  },
   "scripts": {
-    "build": "npm --prefix frontend install --include=dev --no-audit --no-fund && npm --prefix frontend run build && npm --prefix backend install --omit=dev --no-audit --no-fund",
+    "build": "npm --prefix frontend install --include=dev --no-audit --no-fund && npm --prefix frontend run build",
     "postinstall": "npm run build",
     "start": "node backend/src/server.js"
   }
