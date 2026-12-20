@@ -141,7 +141,7 @@ const Contact = () => {
                                 </div>
                                 <div className="quick-info">
                                     <span className="quick-label">Office Hours</span>
-                                    <span className="quick-value">Mon - Sat: 9AM - 7PM</span>
+                                    <span className="quick-value">Mon - Sat: 10AM - 7PM</span>
                                 </div>
                             </div>
                         </div>
