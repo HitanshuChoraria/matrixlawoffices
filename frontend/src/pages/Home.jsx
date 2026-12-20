@@ -3,11 +3,10 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Hero from '../components/Hero';
 import WhyChooseUs from '../components/WhyChooseUs';
-import Testimonials from '../components/Testimonials';
 import Awards from '../components/Awards';
 import FadeIn from '../components/FadeIn';
 import '../styles/home.css';
-import lawyerTeam from '../assets/hero/lawyer_team.png';
+import lawOfficeLibrary from '../assets/hero/law_office_library.jpg';
 
 const Home = () => {
     return (
@@ -47,8 +46,8 @@ const Home = () => {
                         <div className="intro-image">
                             <div className="image-container">
                                 <img
-                                    src={lawyerTeam}
-                                    alt="Legal professionals at Matrix Law Offices"
+                                    src={lawOfficeLibrary}
+                                    alt="Matrix Law Offices legal library and chambers desk"
                                 />
                                 <div className="image-overlay"></div>
                             </div>
@@ -64,10 +63,6 @@ const Home = () => {
 
 
             <WhyChooseUs />
-
-            <FadeIn direction="up">
-                <Testimonials />
-            </FadeIn>
 
             <Awards />
 
