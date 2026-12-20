@@ -1,0 +1,17 @@
+{
+  "name": "Matrix Law Offices",
+  "short_name": "Matrix Law",
+  "description": "Indirect Tax, GST, Customs, NCLT & Commercial Litigation Law Firm in Kolkata since 1990.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A192F",
+  "theme_color": "#0A192F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

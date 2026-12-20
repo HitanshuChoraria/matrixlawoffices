@@ -84,6 +84,7 @@ const About = () => {
                 title="About Us | Indirect Tax & Commercial Law Practice Since 1990"
                 description="Led by Advocate Sandip Choraria (former Senior Standing Counsel, CBIC, Calcutta High Court), Matrix Law Offices has practiced indirect taxation and commercial litigation in Kolkata since 1990, with presence across Kolkata, Mumbai, and Indore."
                 keywords="About Matrix Law Offices, Advocate Sandip Choraria, Kolkata Tax Law Firm, CBIC Standing Counsel Calcutta High Court, Indirect Tax Lawyers Since 1990"
+                breadcrumbName="About Us"
             />
 
             <div className="page-header">

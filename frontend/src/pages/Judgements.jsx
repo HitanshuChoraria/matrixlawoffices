@@ -133,6 +133,7 @@ const Judgements = () => {
                 title="Latest Calcutta High Court Judgments | GST, Tax & Commercial Law"
                 description="Live updates on the latest Calcutta High Court judgments covering GST, Indirect Tax, Customs, Excise, Direct Tax, NCLT, and commercial matters."
                 keywords="Calcutta High Court Judgments, Latest Calcutta HC GST Rulings, Indirect Tax Orders Kolkata, Income Tax Calcutta High Court, Legal Updates India"
+                breadcrumbName="Judgements"
             />
 
             {/* Hero Section */}

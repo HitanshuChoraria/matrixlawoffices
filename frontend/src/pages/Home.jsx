@@ -13,7 +13,7 @@ const Home = () => {
     return (
         <div className="home-page">
             <SEO
-                title="Indirect Tax, GST & Commercial Litigation Law Firm in Kolkata"
+                title="Matrix Law Offices | Indirect Tax, GST & Commercial Litigation Law Firm in Kolkata"
                 description="Matrix Law Offices, led by Advocate Sandip Choraria in Kolkata since 1990, provides expert representation in GST, VAT, Service Tax, Customs, Excise, NCLT, Commercial Suits, and Mediation across Kolkata, Mumbai, and Indore."
                 keywords="Matrix Law Offices Kolkata, Advocate Sandip Choraria, Best GST Lawyer Kolkata, Indirect Tax Advocate, Calcutta High Court Lawyer, Customs Excise Lawyer, NCLT IBC Kolkata, Commercial Litigation Mumbai Indore"
             />

@@ -47,6 +47,7 @@ const Team = () => {
                 title="Meet Our Legal Team | Advocate Sandip Choraria & Associates"
                 description="Meet Advocate Sandip Choraria and the legal professionals at Matrix Law Offices across Kolkata, Mumbai, and Indore specializing in GST, indirect tax, NCLT, and commercial litigation."
                 keywords="Advocate Sandip Choraria, Matrix Law Offices Team, GST Advocate Kolkata, Calcutta High Court Lawyers, Indirect Tax Team Mumbai Indore"
+                breadcrumbName="Our Team"
             />
 
             <div className="page-header">

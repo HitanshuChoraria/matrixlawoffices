@@ -18,6 +18,7 @@ const ForgotPassword = () => {
             <SEO
                 title="Reset Password"
                 description="Request assistance resetting your Matrix Law Offices portal password."
+                noindex
             />
             <div className="auth-left">
                 <div className="auth-branding">

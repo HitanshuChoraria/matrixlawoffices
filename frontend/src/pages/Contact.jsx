@@ -86,8 +86,9 @@ const Contact = () => {
         <div className="contact-page">
             <SEO
                 title="Contact Us | Book a Legal Consultation"
-                description="Contact Matrix Law Offices for legal assistance in India. Reach our offices in Kolkata, Mumbai, and Indore. Book your legal consultation today."
-                keywords="Law Office Contact, Legal Consultation India, Matrix Law Offices Phone, Lawyer Office Address"
+                description="Contact Matrix Law Offices in Kolkata (Stephen House, 4 B.B.D. Bag, 700001) for GST, indirect tax, NCLT, and commercial litigation counsel. Call +91 98300 22880 or email contact@matrixlawoffices.com."
+                keywords="Matrix Law Offices Contact, Legal Consultation Kolkata, Matrix Law Offices Phone, Stephen House BBD Bag Lawyer, Advocate Sandip Choraria Contact"
+                breadcrumbName="Contact Us"
             />
 
             <div className="page-header contact-header">

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
+import SEO from '../../components/SEO';
 import '../../styles/auth.css';
 
 const Signup = () => {
@@ -67,6 +68,7 @@ const Signup = () => {
 
     return (
         <div className="auth-page">
+            <SEO title="Create Account" description="Create a client portal account at Matrix Law Offices." noindex />
             <div className="auth-left">
                 <div className="auth-branding">
                     <div className="auth-logo">

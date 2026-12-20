@@ -143,6 +143,7 @@ const PracticeAreas = () => {
                 title="Practice Areas | GST, Indirect Tax, Customs, NCLT & Commercial Litigation"
                 description="Explore legal services at Matrix Law Offices: GST, VAT, Service Tax, Customs, Central Excise, Direct Tax, IBC & NCLT, Commercial Litigation, Arbitration, and Mediation across Kolkata, Mumbai, and Indore."
                 keywords="GST Lawyer Kolkata, VAT Service Tax Advocate, Customs Excise Litigation, NCLT IBC Lawyer, Commercial Suits Mediation India, Direct Tax Consultancy"
+                breadcrumbName="Practice Areas"
             />
 
             <div className="page-header practice-header">

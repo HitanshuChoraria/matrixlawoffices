@@ -9,6 +9,7 @@ const NotFound = () => {
             <SEO
                 title="Page Not Found"
                 description="The page you are looking for could not be found on Matrix Law Offices."
+                noindex
             />
             <div className="not-found-card">
                 <span className="not-found-code">404</span>

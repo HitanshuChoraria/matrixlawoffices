@@ -75,6 +75,7 @@ const LegalPage = ({ type = 'terms' }) => {
             <SEO
                 title={content.title}
                 description={content.subtitle}
+                breadcrumbName={content.title}
             />
 
             <div className="page-header">

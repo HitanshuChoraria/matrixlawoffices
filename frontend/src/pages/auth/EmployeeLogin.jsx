@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
+import SEO from '../../components/SEO';
 import '../../styles/auth.css';
 
 const EmployeeLogin = () => {
@@ -33,6 +34,7 @@ const EmployeeLogin = () => {
 
     return (
         <div className="auth-page">
+            <SEO title="Employee Login" description="Secure employee portal login for Matrix Law Offices." noindex />
             <div className="auth-left">
                 <div className="auth-branding">
                     <div className="auth-logo">

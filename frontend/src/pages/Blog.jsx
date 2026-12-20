@@ -96,6 +96,7 @@ const Blog = () => {
                 title="Indian Legal & Tax Insights | GST, Customs, NCLT & Direct Tax Blog"
                 description="Live Indian legal and tax articles covering GST, Indirect Tax, Customs, Excise, Direct Tax, Corporate Law, and NCLT from leading Indian legal publications."
                 keywords="Indian GST Blog, Tax Law Articles India, Customs Excise Updates, NCLT Company Law Blog, Income Tax Analysis India"
+                breadcrumbName="Blog"
             />
 
             <div className="page-header">
