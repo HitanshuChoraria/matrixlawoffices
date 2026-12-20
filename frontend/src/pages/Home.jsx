@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Hero from '../components/Hero';
 import WhyChooseUs from '../components/WhyChooseUs';
-import Awards from '../components/Awards';
 import FadeIn from '../components/FadeIn';
 import '../styles/home.css';
 import lawOfficeLibrary from '../assets/hero/law_office_library.jpg';
@@ -63,8 +62,6 @@ const Home = () => {
 
 
             <WhyChooseUs />
-
-            <Awards />
 
 
         </div>
