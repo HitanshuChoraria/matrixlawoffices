@@ -1,6 +1,15 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import express from "express";
 import cors from "cors";
 import routes from "./routes/index.js";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const frontendDistPath = path.resolve(__dirname, "../../frontend/dist");
+const frontendIndexPath = path.join(frontendDistPath, "index.html");
+const hasFrontendBuild = fs.existsSync(frontendIndexPath);
 
 const app = express();
 
@@ -49,15 +58,8 @@ app.use((err, req, res, next) => {
   return next(err);
 });
 
+// API routes
 app.use("/api", routes);
-
-app.get("/", (req, res) => {
-  res.json({
-    success: true,
-    service: "Matrix Law Offices API",
-    status: "running",
-  });
-});
 
 // 404 handler for unknown API routes
 app.use("/api", (req, res) => {
@@ -66,6 +68,39 @@ app.use("/api", (req, res) => {
     message: `API endpoint not found: ${req.method} ${req.originalUrl}`,
   });
 });
+
+// Serve built React/Vite frontend on the same domain when available
+if (hasFrontendBuild) {
+  app.use(
+    express.static(frontendDistPath, {
+      index: false,
+      setHeaders: (res, filePath) => {
+        if (filePath.endsWith(".html")) {
+          res.setHeader("Cache-Control", "no-cache");
+        } else if (filePath.includes(`${path.sep}assets${path.sep}`)) {
+          res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+        }
+      },
+    })
+  );
+
+  // Express 5-safe SPA fallback for all non-API GET routes
+  app.use((req, res, next) => {
+    if (req.method === "GET" && !req.path.startsWith("/api")) {
+      res.setHeader("Cache-Control", "no-cache");
+      return res.sendFile(frontendIndexPath);
+    }
+    return next();
+  });
+} else {
+  app.get("/", (req, res) => {
+    res.json({
+      success: true,
+      service: "Matrix Law Offices API",
+      status: "running",
+    });
+  });
+}
 
 // Global error handler — never expose internal stack traces
 app.use((err, req, res, _next) => {

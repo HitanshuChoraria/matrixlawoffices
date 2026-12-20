@@ -1,12 +1,17 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import dotenv from "dotenv";
-dotenv.config(); // MUST be first
 
-import app from "./app.js";
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+dotenv.config({ path: path.resolve(__dirname, "../.env") }); // MUST load before app/mail imports
+
+const { default: app } = await import("./app.js");
 
 const PORT = Number(process.env.PORT) || 5000;
 
 const server = app.listen(PORT, () => {
-  console.log(`Backend running on http://localhost:${PORT}`);
+  console.log(`Server running on http://localhost:${PORT}`);
 });
 
 function shutdown(signal) {
