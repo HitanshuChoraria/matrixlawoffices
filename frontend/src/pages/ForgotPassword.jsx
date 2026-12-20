@@ -61,7 +61,7 @@ const ForgotPassword = () => {
                             <a href="mailto:contact@matrixlawoffices.com" style={{ fontWeight: 600, textDecoration: 'underline' }}>
                                 contact@matrixlawoffices.com
                             </a>{' '}
-                            or call <a href="tel:+919830022880" style={{ fontWeight: 600 }}>+91 98300 22880</a> to complete identity verification and reset access for <strong>{email}</strong>.
+                            or call <a href="tel:+919748022880" style={{ fontWeight: 600 }}>+91 97480 22880</a> to complete identity verification and reset access for <strong>{email}</strong>.
                         </div>
                     ) : (
                         <form className="auth-form" onSubmit={handleSubmit}>

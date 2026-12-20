@@ -88,7 +88,7 @@ export const contactController = async (req, res) => {
   if (!isMailConfigured || !transporter) {
     return res.status(503).json({
       success: false,
-      message: "Email service is temporarily unavailable. Please call +91 98300 22880 or email contact@matrixlawoffices.com.",
+      message: "Email service is temporarily unavailable. Please call +91 97480 22880 or email contact@matrixlawoffices.com.",
     });
   }
 
@@ -128,7 +128,7 @@ export const contactController = async (req, res) => {
     console.error("Email error:", error.message);
     return res.status(500).json({
       success: false,
-      message: "Failed to send message right now. Please try again or call +91 98300 22880.",
+      message: "Failed to send message right now. Please try again or call +91 97480 22880.",
     });
   }
 };

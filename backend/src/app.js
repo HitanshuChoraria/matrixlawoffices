@@ -49,7 +49,7 @@ const PUBLIC_PAGE_META = {
   "/contact": {
     title: "Contact Us | Book a Legal Consultation | Matrix Law Offices",
     description:
-      "Contact Matrix Law Offices in Kolkata (Stephen House, 4 B.B.D. Bag, 700001) for GST, indirect tax, NCLT, and commercial litigation counsel. Call +91 98300 22880 or email contact@matrixlawoffices.com.",
+      "Contact Matrix Law Offices in Kolkata (Stephen House, 4 B.B.D. Bag, 700001) for GST, indirect tax, NCLT, and commercial litigation counsel. Call +91 97480 22880 or email contact@matrixlawoffices.com.",
   },
   "/terms": {
     title: "Terms of Use | Matrix Law Offices",

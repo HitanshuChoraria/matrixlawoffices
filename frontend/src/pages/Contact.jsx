@@ -76,7 +76,7 @@ const Contact = () => {
             }
         } catch (error) {
             console.error(error);
-            setSubmitError('Server error. Please try again later or call +91 98300 22880.');
+            setSubmitError('Server error. Please try again later or call +91 97480 22880.');
         } finally {
             setIsSubmitting(false);
         }
@@ -86,7 +86,7 @@ const Contact = () => {
         <div className="contact-page">
             <SEO
                 title="Contact Us | Book a Legal Consultation"
-                description="Contact Matrix Law Offices in Kolkata (Stephen House, 4 B.B.D. Bag, 700001) for GST, indirect tax, NCLT, and commercial litigation counsel. Call +91 98300 22880 or email contact@matrixlawoffices.com."
+                description="Contact Matrix Law Offices in Kolkata (Stephen House, 4 B.B.D. Bag, 700001) for GST, indirect tax, NCLT, and commercial litigation counsel. Call +91 97480 22880 or email contact@matrixlawoffices.com."
                 keywords="Matrix Law Offices Contact, Legal Consultation Kolkata, Matrix Law Offices Phone, Stephen House BBD Bag Lawyer, Advocate Sandip Choraria Contact"
                 breadcrumbName="Contact Us"
             />
@@ -115,7 +115,7 @@ const Contact = () => {
                                 </div>
                                 <div className="quick-info">
                                     <span className="quick-label">Call Us</span>
-                                    <a href="tel:+919830022880" className="quick-value">+91 98300 22880</a>
+                                    <a href="tel:+919748022880" className="quick-value">+91 97480 22880</a>
                                 </div>
                             </div>
                             <div className="quick-divider"></div>
