@@ -88,7 +88,7 @@ export const contactController = async (req, res) => {
   if (!isMailConfigured || !transporter) {
     return res.status(503).json({
       success: false,
-      message: "Email service is temporarily unavailable. Please call +91 98300 22880 or email taxconcept.sc@gmail.com.",
+      message: "Email service is temporarily unavailable. Please call +91 98300 22880 or email contact@matrixlawoffices.com.",
     });
   }
 

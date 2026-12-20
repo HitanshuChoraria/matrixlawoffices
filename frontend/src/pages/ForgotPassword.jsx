@@ -57,8 +57,8 @@ const ForgotPassword = () => {
                             }}
                         >
                             <strong>Request noted.</strong> For security, please contact our office at{' '}
-                            <a href="mailto:taxconcept.sc@gmail.com" style={{ fontWeight: 600, textDecoration: 'underline' }}>
-                                taxconcept.sc@gmail.com
+                            <a href="mailto:contact@matrixlawoffices.com" style={{ fontWeight: 600, textDecoration: 'underline' }}>
+                                contact@matrixlawoffices.com
                             </a>{' '}
                             or call <a href="tel:+919830022880" style={{ fontWeight: 600 }}>+91 98300 22880</a> to complete identity verification and reset access for <strong>{email}</strong>.
                         </div>

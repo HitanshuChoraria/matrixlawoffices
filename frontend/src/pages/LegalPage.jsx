@@ -46,7 +46,7 @@ const LEGAL_CONTENT = {
             },
             {
                 heading: 'Contact for Privacy Requests',
-                body: 'To update or request deletion of information you submitted through this website, please email taxconcept.sc@gmail.com or write to Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49, Kolkata – 700001.'
+                body: 'To update or request deletion of information you submitted through this website, please email contact@matrixlawoffices.com or write to Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49, Kolkata – 700001.'
             }
         ]
     },

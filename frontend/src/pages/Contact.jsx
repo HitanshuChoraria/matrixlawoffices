@@ -127,7 +127,7 @@ const Contact = () => {
                                 </div>
                                 <div className="quick-info">
                                     <span className="quick-label">Email Us</span>
-                                    <a href="mailto:taxconcept.sc@gmail.com" className="quick-value">taxconcept.sc@gmail.com</a>
+                                    <a href="mailto:contact@matrixlawoffices.com" className="quick-value">contact@matrixlawoffices.com</a>
                                 </div>
                             </div>
                             <div className="quick-divider"></div>

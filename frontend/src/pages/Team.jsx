@@ -18,7 +18,7 @@ const featuredMember = {
     barId: 'Bar Council of West Bengal (2002)',
     image: sandipChorariaImg,
     bio: 'Former Senior Standing Counsel for the Ministry of Finance (CBIC) at the Calcutta High Court (appointed Dec 7, 2020). Alumnus of the University of Calcutta, practicing in GST, VAT, Service Tax, Customs, Excise, NCLT, commercial suits, and mediations.',
-    email: 'taxconcept.sc@gmail.com'
+    email: 'contact@matrixlawoffices.com'
 };
 
 const coreTeam = [
