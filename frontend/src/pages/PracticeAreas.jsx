@@ -257,7 +257,7 @@ const PracticeAreas = () => {
                                             ))}
                                         </div>
                                         <Link
-                                            to="/contact"
+                                            to={`/contact?service=${encodeURIComponent(item.title)}`}
                                             className="btn btn-primary shine-effect"
                                             onClick={(e) => e.stopPropagation()}
                                         >

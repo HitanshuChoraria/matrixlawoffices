@@ -6,6 +6,32 @@ import FadeIn from '../components/FadeIn';
 import '../styles/contact.css';
 import '../styles/about.css';
 
+const ISSUE_OPTIONS = [
+    'GST & Indirect Tax',
+    'Customs & Central Excise',
+    'Direct Tax',
+    'Company Law (NCLT / IBC)',
+    'Commercial Litigation',
+    'Arbitration & Mediation',
+    'Property Dispute',
+    'Other',
+];
+
+function matchIssueType(raw = '') {
+    const value = raw.toLowerCase();
+    if (!value) return null;
+    const exact = ISSUE_OPTIONS.find((opt) => opt.toLowerCase() === value);
+    if (exact) return exact;
+    if (/gst|indirect|vat|service tax/.test(value)) return 'GST & Indirect Tax';
+    if (/custom|excise/.test(value)) return 'Customs & Central Excise';
+    if (/direct tax|income tax/.test(value)) return 'Direct Tax';
+    if (/nclt|ibc|insolvency|bankruptcy|company/.test(value)) return 'Company Law (NCLT / IBC)';
+    if (/arbitrat|mediat/.test(value)) return 'Arbitration & Mediation';
+    if (/property|real estate/.test(value)) return 'Property Dispute';
+    if (/commercial|corporate|contract|banking|finance/.test(value)) return 'Commercial Litigation';
+    return 'Other';
+}
+
 const Contact = () => {
     const [formData, setFormData] = useState({
         name: '',
@@ -23,12 +49,20 @@ const Contact = () => {
 
     useEffect(() => {
         const lawyerName = searchParams.get('lawyer');
-        if (lawyerName) {
-            setFormData(prev => ({
-                ...prev,
-                message: `I would like to book an appointment with ${lawyerName} for a legal consultation.`
-            }));
-        }
+        const serviceParam = searchParams.get('service') || searchParams.get('issue');
+        const matchedIssue = matchIssueType(serviceParam || '');
+
+        if (!lawyerName && !serviceParam) return;
+
+        setFormData((prev) => ({
+            ...prev,
+            issueType: matchedIssue || prev.issueType,
+            message: lawyerName
+                ? `I would like to book an appointment with ${lawyerName} for a legal consultation.`
+                : serviceParam && !prev.message
+                    ? `I would like to inquire about legal assistance regarding ${serviceParam}.`
+                    : prev.message,
+        }));
     }, [searchParams]);
 
     const handleChange = (e) => {
