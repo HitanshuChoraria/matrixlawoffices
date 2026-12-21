@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="manifest" href="/site.webmanifest" />
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Context Guide" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0A192F" />
   <title>Matrix Law Offices | Indirect Tax, GST &amp; Commercial Litigation Law Firm in Kolkata</title>
@@ -40,22 +41,44 @@
           "description": "Official website of Matrix Law Offices, Kolkata — indirect tax, GST, customs, excise, NCLT, and commercial litigation practice led by Advocate Sandip Choraria since 1990.",
           "inLanguage": "en-IN",
           "publisher": {
-            "@id": "https://matrixlawoffices.com/#legalservice"
+            "@id": "https://matrixlawoffices.com/#organization"
           }
         },
         {
-          "@type": "LegalService",
-          "@id": "https://matrixlawoffices.com/#legalservice",
+          "@type": "WebPage",
+          "@id": "https://matrixlawoffices.com/#webpage",
+          "url": "https://matrixlawoffices.com/",
+          "name": "Matrix Law Offices | Indirect Tax, GST & Commercial Litigation Law Firm in Kolkata",
+          "description": "Kolkata-based legal practice active since 1990, led by Advocate Sandip Choraria. GST, Customs, Excise, NCLT, Commercial Suits & Mediation.",
+          "inLanguage": "en-IN",
+          "isPartOf": {
+            "@id": "https://matrixlawoffices.com/#website"
+          },
+          "about": {
+            "@id": "https://matrixlawoffices.com/#organization"
+          }
+        },
+        {
+          "@type": ["LegalService", "LocalBusiness", "Organization"],
+          "@id": "https://matrixlawoffices.com/#organization",
           "name": "Matrix Law Offices",
+          "legalName": "Matrix Law Offices",
           "alternateName": "Matrix Law Offices Kolkata",
           "url": "https://matrixlawoffices.com/",
-          "logo": "https://matrixlawoffices.com/favicon.svg",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://matrixlawoffices.com/favicon.svg"
+          },
           "image": "https://matrixlawoffices.com/og-image.jpg",
           "foundingDate": "1990",
           "description": "Kolkata-based legal practice led by Advocate Sandip Choraria, focusing primarily on indirect taxation (GST, VAT, Service Tax, Customs, Excise), company law (NCLT), commercial suits, and mediations.",
           "telephone": "+91-97480-22880",
           "email": "contact@matrixlawoffices.com",
           "hasMap": "https://www.google.com/maps/search/?api=1&query=Stephen+House,+4+B.B.D.+Bag,+Kolkata+700001",
+          "sameAs": [
+            "https://www.tpf.org.in/profile/16500162705446",
+            "https://www.aiftponline.org/assets/pdf/aiftp-election-2026-2027/validPDF/Sandip_Choraria.pdf"
+          ],
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49",
@@ -64,15 +87,28 @@
             "postalCode": "700001",
             "addressCountry": "IN"
           },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-97480-22880",
+            "email": "contact@matrixlawoffices.com",
+            "contactType": "customer service",
+            "areaServed": "IN",
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "10:00",
+              "closes": "19:00"
+            }
+          },
           "founder": {
-            "@type": "Person",
-            "name": "Advocate Sandip Choraria",
-            "jobTitle": "Proprietor & Advocate",
-            "alumniOf": {
-              "@type": "CollegeOrUniversity",
-              "name": "University of Calcutta"
-            },
-            "description": "Former Senior Standing Counsel for the Ministry of Finance (CBIC) at the Calcutta High Court. Enrolled with the Bar Council of West Bengal in 2002."
+            "@id": "https://matrixlawoffices.com/#founder"
           },
           "areaServed": [
             { "@type": "City", "name": "Kolkata" },
@@ -93,6 +129,60 @@
             "Commercial Litigation",
             "Mediation & Arbitration"
           ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Legal Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "GST & Indirect Tax Law",
+                  "url": "https://matrixlawoffices.com/practice-areas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Customs Law",
+                  "url": "https://matrixlawoffices.com/practice-areas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Direct Tax",
+                  "url": "https://matrixlawoffices.com/practice-areas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Insolvency and Bankruptcy Code (NCLT)",
+                  "url": "https://matrixlawoffices.com/practice-areas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Commercial and Corporate Law",
+                  "url": "https://matrixlawoffices.com/practice-areas"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Arbitration & Mediation",
+                  "url": "https://matrixlawoffices.com/practice-areas"
+                }
+              }
+            ]
+          },
           "openingHoursSpecification": [
             {
               "@type": "OpeningHoursSpecification",
@@ -106,6 +196,44 @@
               ],
               "opens": "10:00",
               "closes": "19:00"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://matrixlawoffices.com/#founder",
+          "name": "Advocate Sandip Choraria",
+          "jobTitle": "Proprietor & Advocate",
+          "url": "https://matrixlawoffices.com/team",
+          "worksFor": {
+            "@id": "https://matrixlawoffices.com/#organization"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Calcutta"
+          },
+          "memberOf": [
+            { "@type": "Organization", "name": "Bar Council of West Bengal" },
+            { "@type": "Organization", "name": "All India Federation of Tax Practitioners (AIFTP)" },
+            { "@type": "Organization", "name": "Direct Taxes Professionals' Association (DTPA)" },
+            { "@type": "Organization", "name": "Calcutta Tax Bar Association (CTBA)" },
+            { "@type": "Organization", "name": "Terapanth Professional Forum (TPF)" }
+          ],
+          "sameAs": [
+            "https://www.tpf.org.in/profile/16500162705446",
+            "https://www.aiftponline.org/assets/pdf/aiftp-election-2026-2027/validPDF/Sandip_Choraria.pdf"
+          ],
+          "description": "Former Senior Standing Counsel for the Ministry of Finance (CBIC) at the Calcutta High Court. Enrolled with the Bar Council of West Bengal in 2002."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://matrixlawoffices.com/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://matrixlawoffices.com/"
             }
           ]
         }
@@ -132,6 +260,7 @@
       <p>
         <strong>Office:</strong> Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49, Kolkata – 700001, West Bengal, India<br />
         <strong>Presence:</strong> Kolkata · Mumbai · Indore<br />
+        <strong>Hours:</strong> Mon – Sat: 10:00 AM – 7:00 PM IST<br />
         <strong>Phone:</strong> <a href="tel:+919748022880">+91 97480 22880</a><br />
         <strong>Email:</strong> <a href="mailto:contact@matrixlawoffices.com">contact@matrixlawoffices.com</a>
       </p>
@@ -144,6 +273,12 @@
         <a href="/blog">Blog</a> ·
         <a href="/contact">Contact Us</a>
       </nav>
+      <footer style="margin-top: 1.5rem; font-size: 0.9rem;">
+        <a href="/privacy">Privacy Policy</a> ·
+        <a href="/terms">Terms of Use</a> ·
+        <a href="/disclaimer">Bar Council Disclaimer</a> ·
+        <a href="/llms.txt">LLMs Guide</a>
+      </footer>
     </main>
   </noscript>
   <script type="module" src="src/main.jsx"></script>

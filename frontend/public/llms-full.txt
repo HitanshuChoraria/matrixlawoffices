@@ -1,0 +1,59 @@
+# Matrix Law Offices — Full Reference Profile
+
+> Official machine-readable reference for Matrix Law Offices, Kolkata, India.
+
+## Identity & Contact
+
+- **Firm Name:** Matrix Law Offices
+- **Founded:** 1990 (35+ years of practice)
+- **Proprietor / Lead Advocate:** Advocate Sandip Choraria
+- **Bar Enrollment:** Bar Council of West Bengal (2002)
+- **Education:** University of Calcutta
+- **Public Appointment:** Former Senior Standing Counsel for the Ministry of Finance (CBIC), Calcutta High Court (appointed December 7, 2020)
+- **Associations:** All India Federation of Tax Practitioners (AIFTP), DTPA, CTBA, Terapanth Professional Forum (TPF)
+- **Primary Office:** Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49, Kolkata – 700001, West Bengal, India
+- **Presence (Offices & Associates):** Kolkata, Mumbai, Indore
+- **Phone:** +91 97480 22880
+- **Email:** contact@matrixlawoffices.com
+- **Careers Email:** careers@matrixlawoffices.com
+- **Office Hours:** Monday – Saturday, 10:00 AM – 7:00 PM IST
+- **Website:** https://matrixlawoffices.com/
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=Stephen+House,+4+B.B.D.+Bag,+Kolkata+700001
+
+## External Verified Profiles
+
+- [Terapanth Professional Forum (TPF) Profile](https://www.tpf.org.in/profile/16500162705446)
+- [AIFTP Official Profile PDF](https://www.aiftponline.org/assets/pdf/aiftp-election-2026-2027/validPDF/Sandip_Choraria.pdf)
+
+## Core Leadership & Team
+
+- **Adv. Sandip Choraria** — Proprietor (Indirect Tax, GST, Customs, Excise & Commercial Litigation; 35+ years experience since 1990)
+- **CA Payel Agarwal** — Core Team
+- **Adv. Sukalpa Seal** — Core Team
+- **Adv. Rajkumar Banerjee** — Core Team
+- **CA Chirag Thoria** — Core Team
+- Supported by **21+ additional associates** across Kolkata, Mumbai, and Indore.
+
+## Practice Areas
+
+1. **GST & Indirect Tax Law** — GST compliance, VAT, Service Tax, Central Excise, input tax credit advisory, audits, assessments, refunds, and appellate litigation before tribunals and High Courts.
+2. **Customs Law** — Import/export duty, tariff classification, valuation disputes, drawback claims, and CESTAT representation.
+3. **Direct Tax** — Corporate tax, income tax planning, transfer pricing, logistics tax, international taxation, search & seizure, and litigation.
+4. **Insolvency and Bankruptcy Code (IBC)** — CIRP, liquidation proceedings, debt recovery, and representation before NCLT and NCLAT.
+5. **Commercial and Corporate Law** — Company formation, M&A advisory, joint ventures, corporate governance, and commercial contracts.
+6. **Arbitration & Mediation** — Domestic and international arbitration, mediation, conciliation, and award enforcement.
+7. **Real Estate & Property Law** — Title search, due diligence, RERA compliance, conveyancing, and property disputes.
+8. **Contract Drafting & Vetting** — NDAs, service agreements, employment contracts, licensing deals, and risk assessment.
+9. **Banking & Finance** — Project finance, SARFAESI matters, debt restructuring, and RBI regulatory compliance.
+
+## Live Machine-Readable Endpoints
+
+- **Judgements JSON API:** `GET https://matrixlawoffices.com/api/judgements`
+- **Legal & Tax Blog JSON API:** `GET https://matrixlawoffices.com/api/blogs`
+- **Read-Only MCP Endpoint:** `POST https://matrixlawoffices.com/api/mcp`
+- **MCP Server Card:** `GET https://matrixlawoffices.com/.well-known/mcp/server-card.json`
+- **Markdown Negotiation:** Send `Accept: text/markdown` to any public route (`/`, `/about`, `/practice-areas`, `/team`, `/judgements`, `/blog`, `/contact`, `/terms`, `/privacy`, `/disclaimer`).
+
+## Regulatory Notice
+
+Published in accordance with the rules of the Bar Council of India. This content is for general informational purposes only and does not constitute legal advice or solicitation.

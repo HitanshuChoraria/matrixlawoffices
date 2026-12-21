@@ -1,0 +1,28 @@
+# Matrix Law Offices
+
+> Kolkata-based legal practice founded in 1990 and led by Advocate Sandip Choraria (former Senior Standing Counsel, Ministry of Finance, CBIC, Calcutta High Court), specializing in indirect taxation (GST, VAT, Service Tax, Customs, Central Excise), Direct Tax, Company Law (NCLT), IBC, commercial litigation, arbitration, and mediation across Kolkata, Mumbai, and Indore.
+
+Matrix Law Offices operates from Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49, Kolkata – 700001, West Bengal, India. Office hours are Monday to Saturday, 10:00 AM to 7:00 PM IST. Contact: +91 97480 22880 | contact@matrixlawoffices.com.
+
+## Main Pages
+
+- [Home](https://matrixlawoffices.com/): Overview of Matrix Law Offices, founding legacy since 1990, core credentials, and consultation links.
+- [About Us](https://matrixlawoffices.com/about): Firm history, mission, timeline, bar enrollment (Bar Council of West Bengal, 2002), CBIC Senior Standing Counsel appointment, and affiliations (AIFTP, DTPA, CTBA).
+- [Practice Areas](https://matrixlawoffices.com/practice-areas): Detailed scope across GST & Indirect Tax, Customs Law, Direct Tax, Insolvency and Bankruptcy Code (NCLT), Commercial & Corporate Law, Arbitration & Mediation, Real Estate & Property Law, Contract Drafting & Vetting, and Banking & Finance.
+- [Our Team](https://matrixlawoffices.com/team): Profile of Proprietor Advocate Sandip Choraria, core leadership (CA Payel Agarwal, Adv. Sukalpa Seal, Adv. Rajkumar Banerjee, CA Chirag Thoria), and 21 supporting associates.
+- [Judgements](https://matrixlawoffices.com/judgements): Live tracking of recent Calcutta High Court judgments covering GST, customs, excise, direct tax, NCLT, and commercial matters.
+- [Blog](https://matrixlawoffices.com/blog): Live Indian legal and tax insights covering GST, customs, excise, direct tax, corporate law, and NCLT developments.
+- [Contact Us](https://matrixlawoffices.com/contact): Kolkata office address, phone (+91 97480 22880), email (contact@matrixlawoffices.com), hours (Mon–Sat: 10 AM – 7 PM IST), and consultation booking form.
+
+## Legal & Policies
+
+- [Terms of Use](https://matrixlawoffices.com/terms): Conditions governing use of the Matrix Law Offices website.
+- [Privacy Policy](https://matrixlawoffices.com/privacy): How submitted inquiry data is collected, used, and protected.
+- [Bar Council Disclaimer](https://matrixlawoffices.com/disclaimer): Regulatory disclaimer published in accordance with Bar Council of India rules.
+
+## Optional
+
+- [Extended Firm Profile (llms-full.txt)](https://matrixlawoffices.com/llms-full.txt): Single-file complete Markdown profile of the firm, leadership, practice areas, and contact details.
+- [XML Sitemap](https://matrixlawoffices.com/sitemap.xml): Machine-readable index of all public pages.
+- [MCP Server Card](https://matrixlawoffices.com/.well-known/mcp/server-card.json): Discovery document for Matrix Law Offices' read-only Model Context Protocol (MCP) endpoint at `/api/mcp`.
+- [Robots & Content Signals](https://matrixlawoffices.com/robots.txt): Crawl rules and AI Content Signals policy.

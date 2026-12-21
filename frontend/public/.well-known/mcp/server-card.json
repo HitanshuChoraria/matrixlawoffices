@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.matrixlawoffices/website",
+  "title": "Matrix Law Offices",
+  "version": "1.0.0",
+  "description": "Read-only firm profile, practice areas, live Calcutta High Court judgments, and Indian tax & legal insights from Matrix Law Offices (Kolkata, India).",
+  "websiteUrl": "https://matrixlawoffices.com/",
+  "icons": [
+    {
+      "src": "https://matrixlawoffices.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "supportedProtocolVersions": [
+    "2025-06-18"
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://matrixlawoffices.com/api/mcp"
+    }
+  ]
+}
