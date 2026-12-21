@@ -1,4 +1,27 @@
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
+function isLocalHostname(hostname = "") {
+  return hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1" || hostname === "[::1]";
+}
+
+function resolveApiBaseUrl() {
+  const raw = (import.meta.env.VITE_API_BASE_URL || "").trim().replace(/\/+$/, "");
+  if (!raw) return "";
+
+  if (typeof window !== "undefined") {
+    try {
+      const parsed = new URL(raw, window.location.origin);
+      // Never let a localhost API URL baked into a build break a live production site
+      if (isLocalHostname(parsed.hostname) && !isLocalHostname(window.location.hostname)) {
+        return "";
+      }
+    } catch {
+      return "";
+    }
+  }
+
+  return raw;
+}
+
+const API_BASE_URL = resolveApiBaseUrl();
 const REQUEST_TIMEOUT_MS = 15000;
 
 async function request(endpoint, options = {}) {
