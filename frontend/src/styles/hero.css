@@ -39,6 +39,19 @@
     animation: kenBurns 15s ease-out forwards;
 }
 
+.hero-slide.initial {
+    opacity: 1;
+    transition: none;
+    transform: scale(1);
+    animation: none;
+}
+
+.hero-slide picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
 @keyframes kenBurns {
     from {
         transform: scale(1.1);
@@ -138,7 +151,6 @@
     width: 100%;
     margin: 0 auto;
     padding: 0 var(--spacing-lg);
-    animation: slideInUp 1s ease-out;
     text-align: left;
     display: flex;
     flex-direction: column;
@@ -387,6 +399,20 @@
 @media (max-width: 768px) {
     .hero-section {
         min-height: 600px;
+    }
+
+    .hero-slide {
+        transform: scale(1);
+    }
+
+    .hero-slide.active {
+        animation: none;
+    }
+
+    .hero-badge,
+    .hero-trust {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
     }
 
     .hero-title {

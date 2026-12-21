@@ -6,6 +6,7 @@ import WhyChooseUs from '../components/WhyChooseUs';
 import FadeIn from '../components/FadeIn';
 import '../styles/home.css';
 import lawOfficeLibrary from '../assets/hero/law_office_library.jpg';
+import lawOfficeLibraryMobile from '../assets/hero/law_office_library_mobile.jpg';
 
 const Home = () => {
     return (
@@ -44,14 +45,17 @@ const Home = () => {
                     <FadeIn delay={0.2} direction="left">
                         <div className="intro-image">
                             <div className="image-container">
-                                <img
-                                    src={lawOfficeLibrary}
-                                    alt="Matrix Law Offices legal library and chambers desk"
-                                    loading="lazy"
-                                    decoding="async"
-                                    width="1024"
-                                    height="768"
-                                />
+                                <picture>
+                                    <source media="(max-width: 768px)" srcSet={lawOfficeLibraryMobile} />
+                                    <img
+                                        src={lawOfficeLibrary}
+                                        alt="Matrix Law Offices legal library and chambers desk"
+                                        loading="lazy"
+                                        decoding="async"
+                                        width="1024"
+                                        height="768"
+                                    />
+                                </picture>
                                 <div className="image-overlay"></div>
                             </div>
                             <div className="experience-badge">

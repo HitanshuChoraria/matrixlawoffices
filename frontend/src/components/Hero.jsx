@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import '../styles/hero.css';
 
 import luxuryFirm from '../assets/hero/luxury_firm.png';
+import luxuryFirmMobile from '../assets/hero/luxury_firm_mobile.jpg';
 import justiceStatue from '../assets/hero/justice_statue.png';
 import expertDiscussion from '../assets/hero/expert_discussion.png';
 import lawBooks from '../assets/hero/law_books.png';
@@ -33,11 +34,11 @@ const Hero = () => {
         const enableSlides = () => setExtraSlidesReady(true);
 
         if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
-            const idleId = window.requestIdleCallback(enableSlides, { timeout: 2500 });
+            const idleId = window.requestIdleCallback(enableSlides, { timeout: 3000 });
             return () => window.cancelIdleCallback(idleId);
         }
 
-        timeoutId = setTimeout(enableSlides, 1800);
+        timeoutId = setTimeout(enableSlides, 2500);
         return () => clearTimeout(timeoutId);
     }, []);
 
@@ -76,22 +77,36 @@ const Hero = () => {
             {/* Background Slides */}
             {sliderImages.map((img, index) => {
                 const shouldRender = index === 0 || extraSlidesReady || index === currentSlide;
+                const isInitialActive = index === 0 && !extraSlidesReady && currentSlide === 0;
                 return (
                     <div
                         key={index}
-                        className={`hero-slide ${index === currentSlide ? 'active' : ''}`}
+                        className={`hero-slide ${index === currentSlide ? 'active' : ''} ${isInitialActive ? 'initial' : ''}`}
                     >
-                        {shouldRender && (
+                        {shouldRender && index === 0 ? (
+                            <picture>
+                                <source media="(max-width: 768px)" srcSet={luxuryFirmMobile} />
+                                <img
+                                    src={img}
+                                    alt="Matrix Law Offices - Legal Excellence"
+                                    className="hero-slide-img"
+                                    loading="eager"
+                                    decoding="sync"
+                                    width="1024"
+                                    height="1024"
+                                />
+                            </picture>
+                        ) : shouldRender ? (
                             <img
                                 src={img}
                                 alt={`Matrix Law Offices - Legal Excellence Slide ${index + 1}`}
                                 className="hero-slide-img"
-                                loading={index === 0 ? 'eager' : 'lazy'}
-                                decoding={index === 0 ? 'sync' : 'async'}
+                                loading="lazy"
+                                decoding="async"
                                 width="1024"
                                 height="1024"
                             />
-                        )}
+                        ) : null}
                     </div>
                 );
             })}
