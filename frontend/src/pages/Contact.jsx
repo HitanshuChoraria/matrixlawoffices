@@ -171,7 +171,11 @@ const Contact = () => {
                                         </button>
                                     </div>
                                 ) : (
-                                    <form onSubmit={handleSubmit}>
+                                    <form
+                                        onSubmit={handleSubmit}
+                                        toolname="submit_legal_inquiry"
+                                        tooldescription="Submit a legal consultation inquiry to Matrix Law Offices (Kolkata)."
+                                    >
                                         {submitError && (
                                             <div className="form-error-banner" role="alert">
                                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

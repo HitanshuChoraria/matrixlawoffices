@@ -44,7 +44,10 @@ const PUBLIC_ROUTES = [
 let registered = false;
 
 export async function registerWebMcpTools() {
-  if (registered || typeof window === 'undefined' || typeof document === 'undefined') {
+  if (typeof window === 'undefined' || typeof document === 'undefined') {
+    return;
+  }
+  if (registered || window.__matrixWebMcpRegistered) {
     return;
   }
 
@@ -55,6 +58,7 @@ export async function registerWebMcpTools() {
   }
 
   registered = true;
+  window.__matrixWebMcpRegistered = true;
 
   const tools = [
     {

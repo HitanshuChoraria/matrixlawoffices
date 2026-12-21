@@ -100,12 +100,18 @@ function jsonRpcError(id, code, message) {
 
 export const mcpGetController = (_req, res) => {
   return res.status(200).json({
-    server: SERVER_INFO,
+    serverInfo: SERVER_INFO,
     protocolVersion: PROTOCOL_VERSION,
-    transport: "streamable-http",
+    transport: {
+      type: "streamable-http",
+      endpoint: "https://matrixlawoffices.com/api/mcp",
+    },
+    capabilities: {
+      tools: { listChanged: false },
+    },
     endpoint: "https://matrixlawoffices.com/api/mcp",
     serverCard: "https://matrixlawoffices.com/.well-known/mcp/server-card.json",
-    tools: TOOLS.map((t) => ({ name: t.name, description: t.description })),
+    tools: TOOLS,
   });
 };
 

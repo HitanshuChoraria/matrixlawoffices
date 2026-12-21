@@ -6,6 +6,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Context Guide" />
+  <link rel="mcp-server-card" type="application/json" href="/.well-known/mcp/server-card.json" title="MCP Server Card" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0A192F" />
   <title>Matrix Law Offices | Indirect Tax, GST &amp; Commercial Litigation Law Firm in Kolkata</title>
@@ -281,6 +282,98 @@
       </footer>
     </main>
   </noscript>
+  <script>
+    (function () {
+      if (window.__matrixWebMcpRegistered) return;
+      var mc = document.modelContext || navigator.modelContext;
+      if (!mc || typeof mc.registerTool !== 'function') return;
+      window.__matrixWebMcpRegistered = true;
+      var tools = [
+        {
+          name: 'get_firm_info',
+          description: 'Get verified firm details, address, phone number, email, office hours, presence, and leadership for Matrix Law Offices (Kolkata).',
+          inputSchema: { type: 'object', properties: {} },
+          execute: function () {
+            return Promise.resolve(JSON.stringify({
+              name: 'Matrix Law Offices',
+              founded: 1990,
+              proprietor: 'Advocate Sandip Choraria',
+              address: 'Stephen House, 4 B.B.D. Bag, 3rd Floor, Room No. 49, Kolkata – 700001, West Bengal, India',
+              presence: ['Kolkata', 'Mumbai', 'Indore'],
+              phone: '+91 97480 22880',
+              email: 'contact@matrixlawoffices.com',
+              hours: 'Monday – Saturday, 10:00 AM – 7:00 PM IST',
+              website: 'https://matrixlawoffices.com/'
+            }));
+          }
+        },
+        {
+          name: 'get_practice_areas',
+          description: 'List the legal practice areas handled by Matrix Law Offices across Kolkata, Mumbai, and Indore.',
+          inputSchema: { type: 'object', properties: {} },
+          execute: function () {
+            return Promise.resolve(JSON.stringify({
+              practiceAreas: [
+                'GST & Indirect Tax Law',
+                'Customs Law',
+                'Direct Tax',
+                'Insolvency and Bankruptcy Code (NCLT / NCLAT)',
+                'Commercial and Corporate Law',
+                'Arbitration & Mediation',
+                'Real Estate & Property Law',
+                'Contract Drafting & Vetting',
+                'Banking & Finance'
+              ]
+            }));
+          }
+        },
+        {
+          name: 'get_latest_judgements',
+          description: 'Fetch live Calcutta High Court judgments covering GST, customs, excise, direct tax, NCLT, and commercial matters.',
+          inputSchema: { type: 'object', properties: { limit: { type: 'number', description: 'Maximum number of judgments (1-18).' } } },
+          execute: function (args) {
+            var limit = Math.max(1, Math.min(18, Number(args && args.limit) || 10));
+            return fetch('/api/judgements').then(function (r) { return r.json(); }).then(function (d) {
+              return JSON.stringify({ court: d.court || 'Calcutta High Court', updatedAt: d.updatedAt, items: (d.items || []).slice(0, limit) });
+            });
+          }
+        },
+        {
+          name: 'get_latest_legal_blogs',
+          description: 'Fetch live Indian legal and tax blog articles covering GST, customs, excise, direct tax, corporate law, and NCLT.',
+          inputSchema: { type: 'object', properties: { limit: { type: 'number', description: 'Maximum number of articles (1-16).' } } },
+          execute: function (args) {
+            var limit = Math.max(1, Math.min(16, Number(args && args.limit) || 10));
+            return fetch('/api/blogs').then(function (r) { return r.json(); }).then(function (d) {
+              return JSON.stringify({ updatedAt: d.updatedAt, items: (d.items || []).slice(0, limit) });
+            });
+          }
+        },
+        {
+          name: 'navigate_to_page',
+          description: 'Navigate to a public page on Matrix Law Offices (/, /about, /practice-areas, /team, /judgements, /blog, /contact, /terms, /privacy, /disclaimer).',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              path: { type: 'string', enum: ['/', '/about', '/practice-areas', '/team', '/judgements', '/blog', '/contact', '/terms', '/privacy', '/disclaimer'] }
+            },
+            required: ['path']
+          },
+          execute: function (args) {
+            var p = args && args.path;
+            var allowed = ['/', '/about', '/practice-areas', '/team', '/judgements', '/blog', '/contact', '/terms', '/privacy', '/disclaimer'];
+            if (allowed.indexOf(p) === -1) return Promise.resolve(JSON.stringify({ error: 'Unsupported route' }));
+            window.history.pushState({}, '', p);
+            window.dispatchEvent(new PopStateEvent('popstate'));
+            return Promise.resolve(JSON.stringify({ navigatedTo: p }));
+          }
+        }
+      ];
+      for (var i = 0; i < tools.length; i++) {
+        try { Promise.resolve(mc.registerTool(tools[i])).catch(function () {}); } catch (e) {}
+      }
+    })();
+  </script>
   <script type="module" src="src/main.jsx"></script>
 </body>
 

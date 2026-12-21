@@ -5,19 +5,79 @@
   "version": "1.0.0",
   "description": "Read-only firm profile, practice areas, live Calcutta High Court judgments, and Indian tax & legal insights from Matrix Law Offices (Kolkata, India).",
   "websiteUrl": "https://matrixlawoffices.com/",
-  "icons": [
-    {
-      "src": "https://matrixlawoffices.com/favicon.svg",
-      "mimeType": "image/svg+xml"
-    }
-  ],
+  "protocolVersion": "2025-06-18",
   "supportedProtocolVersions": [
     "2025-06-18"
   ],
+  "serverInfo": {
+    "name": "com.matrixlawoffices/website",
+    "title": "Matrix Law Offices",
+    "version": "1.0.0",
+    "description": "Read-only MCP server for Matrix Law Offices (Kolkata, India)."
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://matrixlawoffices.com/api/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://matrixlawoffices.com/api/mcp"
+    }
+  ],
+  "tools": [
+    {
+      "name": "get_firm_info",
+      "description": "Get verified contact details, address, office hours, founder credentials, and regional presence for Matrix Law Offices (Kolkata).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "get_practice_areas",
+      "description": "List the legal practice areas handled by Matrix Law Offices across Kolkata, Mumbai, and Indore.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "get_calcutta_judgements",
+      "description": "Fetch live Calcutta High Court judgments covering GST, customs, excise, direct tax, NCLT, and commercial law.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "number",
+            "description": "Maximum number of judgments to return (1–18)."
+          }
+        }
+      }
+    },
+    {
+      "name": "get_legal_blogs",
+      "description": "Fetch live Indian legal and tax blog articles covering GST, customs, excise, direct tax, corporate law, and NCLT.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "number",
+            "description": "Maximum number of articles to return (1–16)."
+          }
+        }
+      }
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://matrixlawoffices.com/favicon.svg",
+      "mimeType": "image/svg+xml"
     }
   ]
 }

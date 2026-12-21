@@ -21,6 +21,7 @@ const AGENT_LINK_HEADER = [
   '</llms.txt>; rel="describedby"; type="text/markdown"',
   '</sitemap.xml>; rel="sitemap"; type="application/xml"',
   '</.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"',
+  '</.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"',
   '</robots.txt>; rel="alternate"; type="text/plain"',
 ].join(", ");
 
@@ -345,6 +346,7 @@ if (fs.existsSync(mcpCardPath)) {
     res.setHeader("Content-Type", "application/json; charset=utf-8");
     res.setHeader("Cache-Control", "public, max-age=3600");
     res.setHeader("Access-Control-Allow-Origin", "*");
+    res.setHeader("Content-Signal", CONTENT_SIGNAL_VALUE);
     return res.status(200).send(mcpCardContent);
   };
   app.get("/.well-known/mcp/server-card.json", serveMcpCard);
