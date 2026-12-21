@@ -1,6 +1,6 @@
 /* WhyChooseUs Section Styles */
 .why-choose-section {
-    padding: 8rem 0;
+    padding: 4rem 0 5.5rem;
     background: linear-gradient(180deg, var(--bg-white) 0%, var(--bg-off-white) 100%);
     position: relative;
     overflow: hidden;
@@ -168,7 +168,7 @@
 
 @media (max-width: 640px) {
     .why-choose-section {
-        padding: 5rem 0;
+        padding: 3rem 0 4rem;
     }
 
     .features-grid {
