@@ -192,6 +192,7 @@ const Contact = () => {
                                                     type="text"
                                                     id="name"
                                                     name="name"
+                                                    toolparamdescription="Full name of the person requesting legal consultation"
                                                     required
                                                     value={formData.name}
                                                     onChange={handleChange}
@@ -211,6 +212,7 @@ const Contact = () => {
                                                     type="email"
                                                     id="email"
                                                     name="email"
+                                                    toolparamdescription="Email address for receiving a response from Matrix Law Offices"
                                                     required
                                                     value={formData.email}
                                                     onChange={handleChange}
@@ -233,6 +235,7 @@ const Contact = () => {
                                                     type="tel"
                                                     id="phone"
                                                     name="phone"
+                                                    toolparamdescription="Optional contact phone number"
                                                     value={formData.phone}
                                                     onChange={handleChange}
                                                     onFocus={() => setFocusedField('phone')}
@@ -252,6 +255,7 @@ const Contact = () => {
                                                         id="issueType"
                                                         name="issueType"
                                                         aria-label="Legal Issue Type"
+                                                        toolparamdescription="Category of legal matter such as GST, Customs, Direct Tax, NCLT, or Commercial Litigation"
                                                         value={formData.issueType}
                                                         onChange={handleChange}
                                                     >
@@ -275,6 +279,7 @@ const Contact = () => {
                                             <textarea
                                                 id="message"
                                                 name="message"
+                                                toolparamdescription="Brief summary of the legal inquiry or consultation request"
                                                 rows="5"
                                                 required
                                                 value={formData.message}

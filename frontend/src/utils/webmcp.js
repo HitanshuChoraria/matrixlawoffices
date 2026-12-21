@@ -51,9 +51,16 @@ export async function registerWebMcpTools() {
     return;
   }
 
-  // Support both current W3C draft (document.modelContext) and legacy navigator.modelContext
-  const modelContext = document.modelContext || navigator.modelContext;
-  if (!modelContext || typeof modelContext.registerTool !== 'function') {
+  const hasDocContext = Boolean(
+    document.modelContext && typeof document.modelContext.registerTool === 'function'
+  );
+  const hasNavContext = Boolean(
+    typeof navigator !== 'undefined' &&
+      navigator.modelContext &&
+      typeof navigator.modelContext.registerTool === 'function'
+  );
+
+  if (!hasDocContext && !hasNavContext) {
     return;
   }
 
@@ -160,7 +167,11 @@ export async function registerWebMcpTools() {
 
   for (const tool of tools) {
     try {
-      await modelContext.registerTool(tool);
+      if (hasDocContext) {
+        await document.modelContext.registerTool(tool);
+      } else if (hasNavContext) {
+        await navigator.modelContext.registerTool(tool);
+      }
     } catch {
       // Ignore individual registration failures in experimental browser implementations
     }
