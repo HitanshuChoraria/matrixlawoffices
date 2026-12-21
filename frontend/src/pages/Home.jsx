@@ -47,6 +47,10 @@ const Home = () => {
                                 <img
                                     src={lawOfficeLibrary}
                                     alt="Matrix Law Offices legal library and chambers desk"
+                                    loading="lazy"
+                                    decoding="async"
+                                    width="1024"
+                                    height="768"
                                 />
                                 <div className="image-overlay"></div>
                             </div>

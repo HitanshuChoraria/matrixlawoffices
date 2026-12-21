@@ -153,7 +153,7 @@ const Blog = () => {
                                 <FadeIn direction="up">
                                     <div className="featured-post">
                                         <div className="featured-image">
-                                            <img src={lawBooksImg} alt={featuredPost.title} />
+                                            <img src={lawBooksImg} alt={featuredPost.title} loading="lazy" decoding="async" />
                                             <span className="featured-badge">Latest Featured</span>
                                         </div>
                                         <div className="featured-content">

@@ -19,44 +19,82 @@ const taglines = [
     'Insolvency and Bankruptcy Code',
     'Commercial Litigation and Arbitration',
     'Income Tax',
-
 ];
 
 const Hero = () => {
     const [currentSlide, setCurrentSlide] = useState(0);
     const [currentTagline, setCurrentTagline] = useState(0);
     const [isTyping, setIsTyping] = useState(true);
+    const [extraSlidesReady, setExtraSlidesReady] = useState(false);
+
+    // Defer loading secondary hero slides so mobile LCP only downloads slide 0 immediately
+    useEffect(() => {
+        let timeoutId;
+        const enableSlides = () => setExtraSlidesReady(true);
+
+        if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
+            const idleId = window.requestIdleCallback(enableSlides, { timeout: 2500 });
+            return () => window.cancelIdleCallback(idleId);
+        }
+
+        timeoutId = setTimeout(enableSlides, 1800);
+        return () => clearTimeout(timeoutId);
+    }, []);
 
     useEffect(() => {
+        if (!extraSlidesReady) return;
         const slideInterval = setInterval(() => {
             setCurrentSlide((prev) => (prev + 1) % sliderImages.length);
         }, 5000);
         return () => clearInterval(slideInterval);
-    }, []);
+    }, [extraSlidesReady]);
 
     useEffect(() => {
+        let resetTimer;
         const taglineInterval = setInterval(() => {
             setIsTyping(false);
-            setTimeout(() => {
+            resetTimer = setTimeout(() => {
                 setCurrentTagline((prev) => (prev + 1) % taglines.length);
                 setIsTyping(true);
             }, 500);
         }, 4000);
-        return () => clearInterval(taglineInterval);
+        return () => {
+            clearInterval(taglineInterval);
+            clearTimeout(resetTimer);
+        };
     }, []);
+
+    const handleDotClick = (idx) => {
+        if (!extraSlidesReady && idx > 0) {
+            setExtraSlidesReady(true);
+        }
+        setCurrentSlide(idx);
+    };
 
     return (
         <div className="hero-section" id="home">
             {/* Background Slides */}
-            {sliderImages.map((img, index) => (
-                <div
-                    key={index}
-                    className={`hero-slide ${index === currentSlide ? 'active' : ''}`}
-                    style={{ backgroundImage: `url(${img})` }}
-                    role="img"
-                    aria-label={`Matrix Law Offices - Legal Excellence Slide ${index + 1}`}
-                ></div>
-            ))}
+            {sliderImages.map((img, index) => {
+                const shouldRender = index === 0 || extraSlidesReady || index === currentSlide;
+                return (
+                    <div
+                        key={index}
+                        className={`hero-slide ${index === currentSlide ? 'active' : ''}`}
+                    >
+                        {shouldRender && (
+                            <img
+                                src={img}
+                                alt={`Matrix Law Offices - Legal Excellence Slide ${index + 1}`}
+                                className="hero-slide-img"
+                                loading={index === 0 ? 'eager' : 'lazy'}
+                                decoding={index === 0 ? 'sync' : 'async'}
+                                width="1024"
+                                height="1024"
+                            />
+                        )}
+                    </div>
+                );
+            })}
 
             <div className="hero-overlay"></div>
 
@@ -126,7 +164,7 @@ const Hero = () => {
                         <button
                             key={idx}
                             className={`slider-dot ${idx === currentSlide ? 'active' : ''}`}
-                            onClick={() => setCurrentSlide(idx)}
+                            onClick={() => handleDotClick(idx)}
                             aria-label={`Go to slide ${idx + 1}`}
                         ></button>
                     ))}

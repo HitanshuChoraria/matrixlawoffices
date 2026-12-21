@@ -67,7 +67,7 @@ const Team = () => {
                     <FadeIn direction="up">
                         <div className="team-card team-card-featured">
                             <div className="card-image">
-                                <img src={featuredMember.image} alt={featuredMember.name} />
+                                <img src={featuredMember.image} alt={featuredMember.name} loading="eager" decoding="async" />
                             </div>
                             <div className="card-content">
                                 <h3>{featuredMember.name}</h3>
@@ -113,7 +113,7 @@ const Team = () => {
                             <FadeIn key={member.name} delay={index * 0.08} direction="up">
                                 <div className="team-card team-card-minimal">
                                     <div className="card-image">
-                                        <img src={member.image} alt={member.name} />
+                                        <img src={member.image} alt={member.name} loading="lazy" decoding="async" />
                                     </div>
                                     <div className="card-content">
                                         <h3>{member.name}</h3>

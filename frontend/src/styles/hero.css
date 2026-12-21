@@ -8,6 +8,7 @@
     display: flex;
     align-items: center;
     padding-top: 80px;
+    background: var(--gradient-navy);
     /* Clearance for fixed navbar */
 }
 
@@ -23,6 +24,14 @@
     opacity: 0;
     transition: opacity 1.5s ease-in-out;
     transform: scale(1.1);
+}
+
+.hero-slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
 .hero-slide.active {
