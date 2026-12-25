@@ -10,7 +10,7 @@
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
     "express": "^5.3.0",
-    "nodemailer": "^10.6.8"
+    "nodemailer": "^10.6.11"
   },
   "scripts": {
     "build": "npm --prefix frontend install --include=dev --no-audit --no-fund && npm --prefix frontend run build",

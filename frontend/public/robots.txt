@@ -2,11 +2,5 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
-Disallow: /employee
-Disallow: /client
-Disallow: /employee-login
-Disallow: /client-login
-Disallow: /signup
-Disallow: /forgot-password
 
 Sitemap: https://matrixlawoffices.com/sitemap.xml
